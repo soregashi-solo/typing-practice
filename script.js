@@ -10,3 +10,9 @@ html_target_jp.textContent = target_jp;
 //ローマ字をHTMLに表示
 const html_target_roma = document.querySelector("#target_roma");
 html_target_roma.textContent = target_roma;
+
+//キーを受け取る
+document.addEventListener("keydown", (event) => {
+    const pushed_key = event.key;
+    console.log(pushed_key);
+});
