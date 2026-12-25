@@ -1,0 +1,9 @@
+@charset "utf-8";
+
+#target_roma .pushed_key {
+    color: black;
+}
+
+#target_roma .unpushed_key {
+    color: antiquewhite;
+}
